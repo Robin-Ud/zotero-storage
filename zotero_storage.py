@@ -37,7 +37,7 @@ API_BASE = "https://api.zotero.org"
 # --------------------------------------------------------------------------
 
 def zotero_rodando(banco):
-    """Copia da guarda do zotero-tags/zotero-chaves: o processo chama-se
+    """Copia da guarda do zotero-tags: o processo chama-se
     zotero-bin, e -x casa o nome exato (com -f o proprio pgrep daria falso
     positivo)."""
     if os.path.exists(banco + "-journal"):

@@ -18,7 +18,7 @@
 - **`--aplicar` exige `ZOTERO_USER_ID` e `ZOTERO_API_KEY` em variável de
   ambiente.** Nunca peça para colocar isso no `configs.json`.
 - **A guarda de Zotero aberto usa `pgrep -x zotero-bin`**, não `zotero` —
-  mesma lição do `zotero-tags`/`zotero-chaves`.
+  mesma lição do `zotero-tags`.
 
 ## Por que API e não sqlite direto
 
