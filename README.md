@@ -22,7 +22,7 @@ some, tanto localmente (no próximo sync) quanto no servidor.
 
 Item com anexo PDF que:
 - **não** tem nenhuma das `tags_protegidas` do `configs.json` — hoje `lido`
-  (irmã do `n-lido`/`lido` do [`zotero-tags`](../zotero-tags)), `livro` (ex:
+  (irmã do `n-lido`/`lido` do [`zotero-tags`](../tags)), `livro` (ex:
   *Entomologia Agrícola*, PDF difícil de repor) e `premiado`, e
 - **não** está em nenhuma das coleções protegidas do `configs.json` — hoje
   `Para Ler`, `capim capeta : sorocaba` (*Sporobolus indicus*) e `pesagem 3d`,
@@ -33,7 +33,7 @@ Um PDF solto na biblioteca (sem item bibliográfico pai, caso do
 e coleções checadas são as dele mesmo.
 
 A leitura do banco é sempre em modo `immutable=1` — nunca escreve no sqlite
-local, mesmo padrão do [`zotero-relevancia`](../zotero-relevancia). O script
+local, mesmo padrão do [`zotero-relevancia`](../relevancia). O script
 nunca decide sozinho: dry-run é o padrão, `--aplicar` é que apaga.
 
 ## Pré-requisito do `--aplicar`: API key
