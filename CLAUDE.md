@@ -30,5 +30,7 @@ no sync seguinte, sem drama.
 
 ## Se adicionar uma coleção protegida nova
 
-Só mexer no `colecoes_protegidas` do `configs.json` (`collectionID: nome`).
+Só mexer no `colecoes_protegidas` do `pessoal/configs.json` (`collectionID: nome`; sobrepõe o `configs.json`).
 Não precisa mexer no `.py`.
+
+@pessoal/CLAUDE.md

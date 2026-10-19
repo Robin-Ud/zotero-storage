@@ -8,8 +8,8 @@ zotero.org (o item pai e os metadados ficam intactos) — e o mesmo efeito de
 apagar o anexo pelo proprio app.
 
 Candidato a perder o PDF: item com anexo PDF, sem a tag manual "lido", fora
-das colecoes protegidas do configs.json (hoje: Para Ler, capim capeta :
-sorocaba, pesagem 3d). O criterio nunca mexe no sqlite local — a leitura e
+das colecoes protegidas do configs.json (as suas ficam em pessoal/configs.json,
+que sobrepoe o publico chave a chave). O criterio nunca mexe no sqlite local — a leitura e
 sempre em modo immutable, igual ao zotero-relevancia.
 
 Uso:
@@ -56,6 +56,10 @@ def zotero_rodando(banco):
 def carregar_config(caminho):
     with open(caminho) as arq:
         cfg = json.load(arq)
+    pessoal = os.path.join(os.path.dirname(caminho), "pessoal", "configs.json")
+    if os.path.exists(pessoal):
+        with open(pessoal) as arq:
+            cfg.update(json.load(arq))
     for chave in ("banco", "storage"):
         cfg[chave] = os.path.expanduser(cfg[chave])
     cfg["colecoes_protegidas"] = {int(k): v for k, v in cfg["colecoes_protegidas"].items()}

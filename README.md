@@ -24,9 +24,8 @@ Item com anexo PDF que:
 - **não** tem nenhuma das `tags_protegidas` do `configs.json` — hoje `lido`
   (irmã do `n-lido`/`lido` do [`zotero-tags`](../tags)), `livro` (ex:
   *Entomologia Agrícola*, PDF difícil de repor) e `premiado`, e
-- **não** está em nenhuma das coleções protegidas do `configs.json` — hoje
-  `Para Ler`, `capim capeta : sorocaba` (*Sporobolus indicus*) e `pesagem 3d`,
-  as filas de leitura próxima.
+- **não** está em nenhuma das coleções protegidas (`colecoes_protegidas`) — as
+  filas de leitura próxima, ex.: `Para Ler`.
 
 Um PDF solto na biblioteca (sem item bibliográfico pai, caso do
 *Entomologia Agrícola*) é tratado como o próprio item de referência: as tags
@@ -65,5 +64,6 @@ evita o app tentar sincronizar no meio da operação.
 `storage`: pasta onde ficam os PDFs (`~/Zotero/storage`, usado só para
 calcular o tamanho no relatório). `tags_protegidas`: `["lido", "livro",
 "premiado"]`. `colecoes_protegidas`: `collectionID -> nome`, as filas que
-nunca perdem PDF.
+nunca perdem PDF — vazio no público; as suas vão em `pessoal/configs.json`
+(fora do git), que sobrepõe o `configs.json` chave a chave.
 

@@ -4,10 +4,6 @@
   "storage": "~/Zotero/storage",
   "_nota_tags": "mesmo vocabulario protegido do zotero-tags: marcadores pessoais, nunca criados/apagados por script nenhum.",
   "tags_protegidas": ["lido", "livro", "premiado"],
-  "_nota_colecoes": "collectionID -> nome, so para o relatorio. Item nessas colecoes nunca perde o PDF, tenha ou nao a tag 'lido'.",
-  "colecoes_protegidas": {
-    "3": "Para Ler",
-    "9": "capim capeta : sorocaba (Sporobolus indicus)",
-    "10": "pesagem 3d"
-  }
+  "_nota_colecoes": "collectionID -> nome, so para o relatorio. As suas ficam em pessoal/configs.json, que sobrepoe este. Item nessas colecoes nunca perde o PDF, tenha ou nao a tag 'lido'.",
+  "colecoes_protegidas": {}
 }
