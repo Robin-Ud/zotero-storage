@@ -9,7 +9,7 @@ python3 zotero_storage.py --aplicar       # apaga de verdade via API do zotero.o
 python3 zotero_storage_test.py            # 12 testes
 ```
 
-## Por que não basta apagar o arquivo em `~/Zotero/storage/`
+## Por que não basta apagar o arquivo em `~/zotero/storage/`
 
 Apagar só o arquivo local não libera nada na nuvem: o attachment continua
 existindo na biblioteca, e no próximo sync o Zotero sobe o PDF de volta. Quem
@@ -56,12 +56,12 @@ evita o app tentar sincronizar no meio da operação.
 - **A lixeira** (`deletedItems`).
 - **Item com tag protegida** (`lido`, `livro`, `premiado`) ou em coleção
   protegida — mesmo que o PDF seja grande.
-- **O sqlite local.** A remoção do arquivo em `~/Zotero/storage/` acontece
+- **O sqlite local.** A remoção do arquivo em `~/zotero/storage/` acontece
   pelo próprio Zotero, no sync seguinte ao delete pela API.
 
 ## configs.json
 
-`storage`: pasta onde ficam os PDFs (`~/Zotero/storage`, usado só para
+`storage`: pasta onde ficam os PDFs (`~/zotero/storage`, usado só para
 calcular o tamanho no relatório). `tags_protegidas`: `["lido", "livro",
 "premiado"]`. `colecoes_protegidas`: `collectionID -> nome`, as filas que
 nunca perdem PDF — vazio no público; as suas vão em `pessoal/configs.json`

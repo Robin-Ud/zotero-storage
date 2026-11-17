@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Libera espaco do storage sync gratuito do Zotero (limite de 300MB).
 
-Apagar so o arquivo local em ~/Zotero/storage/<key>/ nao adianta: no proximo
+Apagar so o arquivo local em ~/zotero/storage/<key>/ nao adianta: no proximo
 sync o Zotero sobe o PDF de volta, porque o attachment ainda existe na
 biblioteca. Quem libera espaco de verdade e apagar o ATTACHMENT pela API do
 zotero.org (o item pai e os metadados ficam intactos) — e o mesmo efeito de
