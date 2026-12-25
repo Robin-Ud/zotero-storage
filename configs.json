@@ -1,7 +1,7 @@
 {
   "_comentario": "Caminhos e colecoes protegidas do zotero_storage. Mexa aqui, nao no .py.",
-  "banco": "~/zotero/zotero.sqlite",
-  "storage": "~/zotero/storage",
+  "banco": "/home/rud/thgs/zotero/pdfs/zotero.sqlite",
+  "storage": "/home/rud/thgs/zotero/pdfs/storage",
   "_nota_tags": "mesmo vocabulario protegido do zotero-tags: marcadores pessoais, nunca criados/apagados por script nenhum.",
   "tags_protegidas": ["lido", "livro", "premiado"],
   "_nota_colecoes": "collectionID -> nome, so para o relatorio. As suas ficam em pessoal/configs.json, que sobrepoe este. Item nessas colecoes nunca perde o PDF, tenha ou nao a tag 'lido'.",
